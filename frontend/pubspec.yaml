@@ -1,0 +1,56 @@
+name: greenfield_farmcare
+description: GreenField Farm Care - Farm Management Platform
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.1
+
+  # HTTP
+  http: ^1.2.0
+  dio: ^5.4.3+1
+
+  # Auth - Keycloak OIDC
+  flutter_appauth: ^7.0.1
+  flutter_secure_storage: ^9.2.2
+
+  # Storage
+  shared_preferences: ^2.2.3
+
+  # Image
+  image_picker: ^1.1.2
+  cached_network_image: ^3.3.1
+
+  # Video / HLS
+  video_player: ^2.9.1
+  chewie: ^1.8.5
+
+  # UI
+  flutter_svg: ^2.0.10+1
+  shimmer: ^3.0.0
+  fluttertoast: ^8.2.8
+  intl: ^0.19.0
+  badges: ^3.1.2
+  fl_chart: ^0.68.0
+
+  # File
+  file_picker: ^8.0.7
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

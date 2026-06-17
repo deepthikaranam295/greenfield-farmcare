@@ -1,0 +1,9 @@
+# RTSP -> HLS for farm cameras. Flutter app consumes HLS URLs stored in farmCameras.hlsStreamUrl
+logLevel: info
+rtsp: yes
+hls: yes
+hlsAddress: :8888
+webrtc: no
+paths:
+  all:
+    source: publisher
